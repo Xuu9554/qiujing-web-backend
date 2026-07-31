@@ -1,0 +1,19 @@
+{
+  "name": "qiujing-web-backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 11088 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 11089"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "element-plus": "^2.14.3",
+    "vue": "^3.2.47"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^2.3.4",
+    "vite": "^2.9.16"
+  }
+}
